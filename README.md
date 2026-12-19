@@ -45,5 +45,16 @@ assets/              style.css, app.js, icon.svg
 php -S localhost:8000
 ```
 
+## Vercel
+
+Vercel запускает PHP через общественный рантайм [vercel-php](https://github.com/juicyfx/vercel-php).
+Страницы для него — тонкие обёртки в `api/`, маршруты описаны в `vercel.json`.
+
+```bash
+npx vercel --prod
+```
+
+## Другие хостинги
+
 На Apache стартовую страницу, редиректы со старых `.html` и запрет доступа к служебным папкам
 настраивает `.htaccess`. На nginx эти правила нужно прописать в конфиге самому.

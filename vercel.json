@@ -1,0 +1,15 @@
+{
+  "functions": {
+    "api/*.php": {
+      "runtime": "vercel-php@0.9.0"
+    }
+  },
+  "routes": [
+    { "src": "/index\\.html", "status": 301, "headers": { "Location": "/" } },
+    { "src": "/legion\\.html", "status": 301, "headers": { "Location": "/legion.php" } },
+    { "src": "/(data|includes|templates)(/.*)?", "status": 404 },
+    { "src": "/(\\..*|README\\.md|vercel\\.json)", "status": 404 },
+    { "src": "/(index\\.php)?", "dest": "/api/index.php" },
+    { "src": "/legion(\\.php)?", "dest": "/api/legion.php" }
+  ]
+}

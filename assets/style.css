@@ -43,6 +43,8 @@
 
 * { box-sizing: border-box; }
 
+[hidden] { display: none !important; }
+
 html {
     min-height: 100%;
     scrollbar-color: var(--border-strong) var(--bg);
@@ -224,6 +226,7 @@ h1, .site-title {
     font-family: var(--font-body);
     font-size: .86rem;
     font-weight: 600;
+    text-decoration: none;
     cursor: pointer;
     transition: background .15s, border-color .15s, color .15s, box-shadow .15s;
     white-space: nowrap;

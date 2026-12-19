@@ -1,0 +1,14 @@
+# Apache: стартовая страница и защита служебных папок.
+DirectoryIndex index.php
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Старые адреса статической версии сайта
+    RewriteRule ^index\.html$ index.php [R=301,L]
+    RewriteRule ^legion\.html$ legion.php [R=301,L]
+
+    # Служебные папки не отдаются напрямую
+    RewriteRule ^(data|includes|templates)(/|$) - [F,L]
+</IfModule>
